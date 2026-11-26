@@ -131,8 +131,8 @@ end_money <= BIN_MONEY(25);
 sel_speed <= (Doubling and E5);
 EN_counter_round <= ((CLK2Hz and E6) or E5);
 
-DIV_FREQ_EMU: div_Freq port map(clk,R1,CLK2Hz,CLK3Hz,CLK4Hz,CLK5Hz); --Usar esse componente para o emulador
---DIVFREQ: div_Freq_DE2 port map(clk,R1,CLK2Hz,CLK3Hz,CLK4Hz,CLK5Hz); --Usar esse componente para a placa DE2
+-- DIV_FREQ_EMU: div_Freq port map(clk,R1,CLK2Hz,CLK3Hz,CLK4Hz,CLK5Hz); --Usar esse componente para o emulador
+DIVFREQ: div_Freq_DE2 port map(clk,R1,CLK2Hz,CLK3Hz,CLK4Hz,CLK5Hz); --Usar esse componente para a placa DE2
 MUX_SPEED: mux4_1 port map(CLK2Hz,CLK3Hz,CLK4Hz,CLK5Hz,SPEED_MUX,SPEED);
 REG: reg12 port map(clk,R2,E1,SW(11 downto 0),INIT_MONEY);
 COUNTER_PRIZE_X: counter_prize port map(PRIZE,INIT_MONEY,BIN_MONEY,clk,E5,E1);

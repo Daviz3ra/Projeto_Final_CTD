@@ -13,7 +13,7 @@ begin
 	P1: process(clock, reset)
 	begin
 			if reset= '1' then
-				EA <= E0;
+				EA <= E6;
 			elsif clock'event and clock= '1' and enable = '1' then
 				EA <= PE;
 			end if;

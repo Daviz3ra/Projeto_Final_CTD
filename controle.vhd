@@ -45,6 +45,8 @@ begin
 					end if;
 				when PLAY0 =>
 					E2 <= '1';
+					E3 <= '1';
+					E4 <= '1';
 					if enter = '1' then
 						PE <= PLAY1;
 					else
@@ -52,6 +54,7 @@ begin
 					end if;
 				when PLAY1 =>
 					E3 <= '1';
+					E4 <= '1';
 					if enter = '1' then
 						PE <= PLAY2;
 					else

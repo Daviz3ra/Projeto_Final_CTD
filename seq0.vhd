@@ -13,7 +13,7 @@ begin
 	P1: process(clock, reset)
 	begin
 			if reset= '1' then
-				EA <= E0;
+				EA <= E7;
 			elsif clock'event and clock= '1' and enable = '1' then
 				EA <= PE;
 			end if;
@@ -25,52 +25,52 @@ end process;
 		case EA is
 				when E0 =>
 								contagem <= "0000";
-								PE <= E3;
+								PE <= E6;
 				when E1 =>
 								contagem <= "0001";
-								PE <= E6;
+								PE <= E2;
 				when E2 =>
 								contagem <= "0010";
-								PE <= E4;
+								PE <= E8;
 				when E3 => 
 								contagem <= "0011";
-								PE <= E15;
+								PE <= E10;
 				when E4 =>
 								contagem <= "0100";
-								PE <= E1;
+								PE <= E3;
 				when E5 =>
 								contagem <= "0101";
-								PE <= E14;
+								PE <= E1;
 				when E6 =>
 								contagem <= "0110";
 								PE <= E7;
 				when E7 =>
 								contagem <= "0111";
-								PE <= E11;
+								PE <= E12;
 				when E8 =>
 								contagem <= "1000";
-								PE <= E0;
+								PE <= E4;
 				when E9 =>
 								contagem <= "1001";
-								PE <= E12;
+								PE <= E15;
 				when E10 =>
 								contagem <= "1010";
-								PE <= E13;
+								PE <= E11;
 				when E11 =>
 								contagem <= "1011";
-								PE <= E5;
+								PE <= E14;
 				when E12 =>
 								contagem <= "1100";
-								PE <= E8;
+								PE <= E9;
 				when E13 =>
 								contagem <= "1101";
-								PE <= E2;
+								PE <= E0;
 				when E14 =>
 								contagem <= "1110";
-								PE <= E9;
+								PE <= E13;
 				when E15 =>
 								contagem <= "1111";
-								PE <= E10;
+								PE <= E5;
 
 		end case;
 		end process;

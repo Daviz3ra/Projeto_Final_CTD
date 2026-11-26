@@ -14,7 +14,7 @@ begin
         "100000000000000000000000000" when seq_12bits = x"777" or seq_12bits(11 downto 8) = x"5" else
 
         -- Valores Positivos
-        "000000001111010000100100000" when seq_12bits = x"999" else                   -- +1.000.000 
+        "000000011110100001001000000" when seq_12bits = x"999" else                   -- +1.000.000 
         "000000000011000011010100000" when seq_12bits = x"AAA" else                   -- +100.000   
         "000000000000010011100010000" when seq_12bits = x"123" else                   -- +10.000    
         "000000000000000001111101000" when seq_12bits(11 downto 8) = x"3" else        -- +1.000     
@@ -25,10 +25,10 @@ begin
         -- Valores Negativos (Complemento de dois de 26 bits)
         "011111111111111111111110110" when seq_12bits(11 downto 8) = x"B" else        -- -10 
         "011111111111111111110011100" when seq_12bits(11 downto 8) = x"C" else        -- -100
-        "011111111111111111110000011" when seq_12bits(11 downto 8) = x"D" else        -- -1.000
-        "011111111111111110110001111" when seq_12bits(11 downto 8) = x"E" else        -- -10.000
-        "011111111111111001110100000" when seq_12bits(11 downto 8) = x"F" else        -- -100.000
-        "011111111100001011111100000" when seq_12bits(11 downto 8) = x"2" else        -- -1.000.000
+        "011111111111111110000011000" when seq_12bits(11 downto 8) = x"D" else        -- -1.000
+        "011111111111101100011110000" when seq_12bits(11 downto 8) = x"E" else        -- -10.000
+        "011111111100111100101100000" when seq_12bits(11 downto 8) = x"F" else        -- -100.000
+        "011111100001011110111000000" when seq_12bits(11 downto 8) = x"2" else        -- -1.000.000
 
         -- Lose All (Perde tudo)
         "010000000000000000000000000" when seq_12bits(11 downto 8) = x"0" else        -- Lose All (-33554432)
